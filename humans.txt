@@ -1,0 +1,24 @@
+/* TEAM */
+Owner: Kehnan Damian (ARCHANGEL)
+Site: https://begula16.github.io/portfolio/
+Repository: https://github.com/BEGULA16/portfolio
+
+/* CONTACT */
+Email: damiankehnan@proton.me
+Telegram: 0951 800 6994
+
+/* SOCIAL */
+Facebook: https://www.facebook.com/keh.nan.2025
+Discord: https://discord.com/users/979345835869491200
+TikTok: https://www.tiktok.com/@damian.tar.gz
+GitHub: https://github.com/BEGULA16
+Instagram: https://www.instagram.com/archangelthk/
+Steam: begulagg
+Riot Games: archangelthk
+Roblox: snowflake_2915
+Crunchyroll: begulagg
+
+/* AGENTS */
+Machine-readable profile: https://begula16.github.io/portfolio/profile.json
+LLM context file: https://begula16.github.io/portfolio/llms.txt
+Markdown version: https://begula16.github.io/portfolio/index.md

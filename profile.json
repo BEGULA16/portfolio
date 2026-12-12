@@ -1,0 +1,51 @@
+{
+    "name": "Kehnan Damian",
+    "alternateName": ["ARCHANGEL", "archangelthk", "begulagg"],
+    "persona": "ARCHANGEL",
+    "description": "Server hosting kid and cybersecurity specialist who offers protection for servers and professional offensive security services. Personally he looks like an ordinary guy, but under the hood the alt account ARCHANGEL does the cool shit. Quietly wealthy at roughly $20,000 a month, rarely cashed out publicly, lived on casually.",
+    "url": "https://begula16.github.io/portfolio/",
+    "repository": "https://github.com/BEGULA16/portfolio",
+    "email": "damiankehnan@proton.me",
+    "roles": [
+        "Server Hosting",
+        "Cybersecurity Specialist",
+        "Offensive Security / Penetration Testing",
+        "Backend Developer",
+        "Independent Technician",
+        "Electrical Engineer"
+    ],
+    "expertise": [
+        "Server Hosting",
+        "Server Protection",
+        "Offensive Security",
+        "Penetration Testing",
+        "Network Security",
+        "Backend Development",
+        "Electrical & Hardware Repair",
+        "Robotics",
+        "Foreign Exchange & Cryptocurrency Markets"
+    ],
+    "services": [
+        "Server hosting and infrastructure operations (VPS, game servers, bot servers)",
+        "Server protection, hardening, and monitoring",
+        "Professional offensive security and authorized penetration testing"
+    ],
+    "socials": {
+        "facebook": "https://www.facebook.com/keh.nan.2025",
+        "discord": "https://discord.com/users/979345835869491200",
+        "discordId": "979345835869491200",
+        "tiktok": "https://www.tiktok.com/@damian.tar.gz",
+        "github": "https://github.com/BEGULA16",
+        "instagram": "https://www.instagram.com/archangelthk/",
+        "steam": "begulagg",
+        "riotGames": "archangelthk",
+        "roblox": "snowflake_2915",
+        "crunchyroll": "begulagg",
+        "telegram": "0951 800 6994"
+    },
+    "agentResources": {
+        "llmsTxt": "https://begula16.github.io/portfolio/llms.txt",
+        "markdown": "https://begula16.github.io/portfolio/index.md",
+        "json": "https://begula16.github.io/portfolio/profile.json"
+    }
+}
